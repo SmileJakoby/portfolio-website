@@ -51,7 +51,7 @@ function Hero() {
     <section className="hero section-wrap" id="top">
       <div className="hero-copy">
         <p className="eyebrow">
-          COMPUTER SCIENCE · BYU · EXPECTED DECEMBER 2027
+          COMPUTER SCIENCE · BYU · EXPECTED APRIL 2028
         </p>
         <h1>Software engineer focused on games and graphics.</h1>
         <p className="hero-description">
